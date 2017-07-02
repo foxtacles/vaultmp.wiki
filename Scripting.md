@@ -9,5 +9,5 @@ Scripts can be written in C and C++. It allows for maximum flexibility and an ex
 Scripts can be written in PAWN. With regard to the VaultMP interface, PAWN scripts can be as powerful as C / C++ ones. An example script comes with the vaultmp package. PAWN scripts need to be compiled with pawncc.exe (comes with vaultmp) and the -C64 command line option appended. The entry point of a PAWN script is main.
 
 ## Subcategories
-* [Script examples]()
+* [Script examples](https://github.com/foxtacles/vaultmp/wiki/Script-examples)
 * [VaultMP interface]()
