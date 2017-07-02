@@ -1,5 +1,3 @@
-# What vaultmp is - and what it isn't
-
 This article is to clear up some confusion about what Vault-Tec Multiplayer Mod really is about.
 
 _Mod_ is actually not the best fitting keyword in my opinion. VaultMP is supposed to be much more like a _framework_. It aims for extensibility and scalability. The goal is to provide the tools necessary to create engaging online environments in the Fallout games. It does not impose any limits on what you can do with it (i.e. maximum player count), neither does it has any bias towards any kind of multiplayer game.
