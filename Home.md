@@ -14,5 +14,5 @@ The main goal is to enable players to roam the open world of the wasteland and e
 
 * [What vaultmp is - and what it isn't]()
 * [Download (binaries / source)]()
-* [How to set up the server and connect]()
-* [Scripting]()
+* [How to set up the server and connect](https://github.com/foxtacles/vaultmp/wiki/How-to-set-up-the-server-and-connect)
+* [Scripting](https://github.com/foxtacles/vaultmp/wiki/Scripting)
