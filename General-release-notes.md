@@ -6,7 +6,7 @@ Latest releases are always available from the repo's [release page](https://gith
 
 **Read the client requirements section below before testing!**
 
-Also, read the [Guide for setup](https://github.com/foxtacles/vaultmp/wiki/How-to-set-up-the-server-and-connect) before creating a server
+Also, read the [Guide for setup](https://github.com/foxtacles/vaultmp/wiki/Setup) before creating a server
 
 **NOTE:** The debug versions output log files and stack traces. This data is helpful to fix bugs and improve the mod. Please always attach log files to your problem reports (reproduce your problem with the debug version).
 
