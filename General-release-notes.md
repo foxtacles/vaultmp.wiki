@@ -1,14 +1,14 @@
-Latest releases are always available from the repo [release page](https://github.com/foxtacles/vaultmp/releases)
+Latest releases are always available from the repo's [release page](https://github.com/foxtacles/vaultmp/releases)
 
-**Please note: the mod is in early alpha stage. You need a decent level of computer knowledge to install / set it up at the moment. It is not released for production, just for testing by experienced users.**
+**Please note: the mod is in early alpha stage. You need a decent level of computer knowledge to install/set it up at the moment. It is not released for production, just for testing by experienced users.**
 
 **If you want to 'just play multiplayer', this is not for you. It's only a pre-alpha test build.**
 
 **Read the client requirements section below before testing!**
 
-Also read the [Guide for setup](https://github.com/foxtacles/vaultmp/wiki/How-to-set-up-the-server-and-connect) before creating a server
+Also, read the [Guide for setup](https://github.com/foxtacles/vaultmp/wiki/How-to-set-up-the-server-and-connect) before creating a server
 
-**NOTE:** The debug versions output log files and stacktraces. This data is helpful to fix bugs and improve the mod. Please always attach log files to your problem reports (reproduce your problem with the debug version).
+**NOTE:** The debug versions output log files and stack traces. This data is helpful to fix bugs and improve the mod. Please always attach log files to your problem reports (reproduce your problem with the debug version).
 
 ### Client requirements
 > VaultMP is not compatible with the no-gore (cut) versions of the games released in Germany.
