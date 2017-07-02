@@ -10,4 +10,4 @@ Scripts can be written in PAWN. With regard to the VaultMP interface, PAWN scrip
 
 ## Subcategories
 * [Script examples](https://github.com/foxtacles/vaultmp/wiki/Script-examples)
-* [VaultMP interface]()
+* [VaultMP interface](https://github.com/foxtacles/vaultmp/wiki/VaultMP-interface)
