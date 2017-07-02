@@ -1,3 +1,5 @@
+> TODO: add image?
+
 This script uses a timer to check for the player being in a special area. If the player is in that area and is sneaking, he will find a hidden nuka cola.
 
 ## Code
