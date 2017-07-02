@@ -1,3 +1,5 @@
+> TODO: add image?
+
 This script uses a timer to check for the player being near a special spot. If the player is near that spot and has a certain Z-angle, he will find a broken 9mm pistol.
 
 ## Code
